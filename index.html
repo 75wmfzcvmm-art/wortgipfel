@@ -29,22 +29,24 @@
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-title" content="Wortgipfel">
 <meta name="theme-color" content="#0F2A52">
-<meta name="description" content="Sieben Buchstaben, ein bester Zug. Findest du ihn?">
+<meta name="description" content="Wort-Rätsel: Leg mit sieben Buchstaben ein Wort mit genug Punkten. Wie viele schaffst du in Folge?">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Wortgipfel">
-<meta property="og:title" content="Wortgipfel: Findest du den besten Zug?">
-<meta property="og:description" content="Sieben Buchstaben, ein bester Zug. Tippe auf den Link und spiel dieses Rätsel.">
+<meta property="og:title" content="Wortgipfel: Schaffst du dieses Rätsel?">
+<meta property="og:description" content="Sieben Buchstaben, ein Versuch. Antippen und sofort spielen, ohne Anmeldung.">
 <meta property="og:image" content="https://75wmfzcvmm-art.github.io/wortgipfel/icon.png">
 <meta name="twitter:card" content="summary">
-<style>body{background:#0F2A52;overscroll-behavior:none;-webkit-user-select:none;user-select:none}input{-webkit-user-select:text;user-select:text}</style>
+<style>@font-face{font-family:"Nunito Sans";src:url(nunito-sans.woff2) format("woff2");font-weight:200 1000;font-display:swap}
+#start{margin:auto;display:flex;gap:4px;font:900 26px "Avenir Next","Nunito Sans",sans-serif;color:#10264A}#start b{width:32px;height:36px;line-height:36px;text-align:center;border-radius:6px;background:#FFF1D0;box-shadow:0 3px 0 #D19A4A}
+body{background:#0F2A52;overscroll-behavior:none;-webkit-user-select:none;user-select:none}input{-webkit-user-select:text;user-select:text}</style>
 <script>if('serviceWorker' in navigator)navigator.serviceWorker.register('sw.js')</script>
 </head>
 
   <body>
     <!-- Use static rendering with Expo Router to support running without JavaScript. -->
-    <noscript> You need to enable JavaScript to run this app. </noscript>
+    <noscript>Wortgipfel braucht JavaScript. Bitte schalte es im Browser ein.</noscript>
     <!-- The root element for your Expo app. -->
-    <div id="root"></div>
-  <script src="/wortgipfel/_expo/static/js/web/index-df9a82bd87f8a7caa13962fd04868b67.js" defer></script>
+    <div id="root"><div id="start" role="img" aria-label="Wortgipfel lädt"><b>G</b><b>I</b><b>P</b><b>F</b><b>E</b><b>L</b></div></div>
+  <script src="/wortgipfel/_expo/static/js/web/index-48048253c132db0402b21d423157ab32.js" defer></script>
 </body>
 </html>
