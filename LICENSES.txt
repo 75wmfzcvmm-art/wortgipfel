@@ -1,3 +1,9 @@
+Wortliste: enz/german-wordlist (https://github.com/enz/german-wordlist), CC0 1.0 (https://creativecommons.org/publicdomain/zero/1.0/deed.de)
+Worthäufigkeiten: hermitdave/FrequencyWords, angepasst (https://github.com/hermitdave/FrequencyWords), CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/deed.de)
+Wortauswahl und Erklärungen: Wiktionary-Autoren, angepasst (https://de.wiktionary.org), CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/deed.de)
+
+Die daraus abgeleiteten Wortlisten stehen ebenfalls unter CC BY-SA 4.0: https://75wmfzcvmm-art.github.io/wortgipfel/wortlisten/index.html
+
 ## base64-js (MIT)
 
 The MIT License (MIT)
@@ -149,7 +155,7 @@ LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 
-## @expo/dom-webview, @expo/log-box, @expo/metro-runtime, expo, expo-asset, expo-audio, expo-constants, expo-crypto, expo-file-system, expo-font, expo-keep-awake, expo-modules-core, expo-modules-jsi, expo-splash-screen, expo-status-bar, expo-store-review, expo-tracking-transparency (MIT)
+## @expo/dom-webview, @expo/log-box, @expo/metro-runtime, expo, expo-apple-authentication, expo-asset, expo-audio, expo-constants, expo-crypto, expo-file-system, expo-font, expo-keep-awake, expo-modules-core, expo-modules-jsi, expo-splash-screen, expo-status-bar, expo-store-review, expo-tracking-transparency, expo-web-browser (MIT)
 
 The MIT License (MIT)
 
